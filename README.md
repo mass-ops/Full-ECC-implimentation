@@ -17,7 +17,7 @@ Instead of encrypting data directly with curve math, this project uses a hybrid 
 Make sure you have Rust installed along with the `rand` and `num-bigint` crates, then run:
 
 ```bash
-cargo run
+cargo run --release
 ```
 
 ## Sample Output

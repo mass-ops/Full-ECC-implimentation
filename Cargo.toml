@@ -1,0 +1,10 @@
+[package]
+name = "ecc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num-bigint = { version = "0.5.1", features = ["rand_0_10"] }
+
+
+rand = "0.10.4"
